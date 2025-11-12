@@ -11,10 +11,11 @@
 using System;
 using System.Reflection;
 
+[assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("63b07033-e20d-4169-802a-59b3e472a584")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("FogadoWebAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ccef779a83519f32affb70a915dc749b68bf80e2")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fdde9ea7fc10b7ab144f7001f119232aa762498a")]
 [assembly: System.Reflection.AssemblyProductAttribute("FogadoWebAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FogadoWebAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
