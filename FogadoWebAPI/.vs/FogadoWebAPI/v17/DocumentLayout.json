@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kiss.bence\\Documents\\backend\\FogadoWebAPI\\FogadoWebAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5B1866A6-6FF1-4777-8510-27981C6D4BD4}|FogadoWebAPI\\FogadoWebAPI.csproj|c:\\users\\kiss.bence\\documents\\backend\\fogadowebapi\\fogadowebapi\\fogadowebapi\\models\\foglalas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B1866A6-6FF1-4777-8510-27981C6D4BD4}|FogadoWebAPI\\FogadoWebAPI.csproj|solutionrelative:fogadowebapi\\models\\foglalas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B1866A6-6FF1-4777-8510-27981C6D4BD4}|FogadoWebAPI\\FogadoWebAPI.csproj|c:\\users\\kiss.bence\\documents\\backend\\fogadowebapi\\fogadowebapi\\fogadowebapi\\models\\szoba.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B1866A6-6FF1-4777-8510-27981C6D4BD4}|FogadoWebAPI\\FogadoWebAPI.csproj|solutionrelative:fogadowebapi\\models\\szoba.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B1866A6-6FF1-4777-8510-27981C6D4BD4}|FogadoWebAPI\\FogadoWebAPI.csproj|c:\\users\\kiss.bence\\documents\\backend\\fogadowebapi\\fogadowebapi\\fogadowebapi\\models\\vendeg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B1866A6-6FF1-4777-8510-27981C6D4BD4}|FogadoWebAPI\\FogadoWebAPI.csproj|solutionrelative:fogadowebapi\\models\\vendeg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Szoba.cs",
+              "DocumentMoniker": "C:\\Users\\kiss.bence\\Documents\\backend\\FogadoWebAPI\\FogadoWebAPI\\FogadoWebAPI\\Models\\Szoba.cs",
+              "RelativeDocumentMoniker": "FogadoWebAPI\\Models\\Szoba.cs",
+              "ToolTip": "C:\\Users\\kiss.bence\\Documents\\backend\\FogadoWebAPI\\FogadoWebAPI\\FogadoWebAPI\\Models\\Szoba.cs",
+              "RelativeToolTip": "FogadoWebAPI\\Models\\Szoba.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T10:34:41.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Foglalas.cs",
+              "DocumentMoniker": "C:\\Users\\kiss.bence\\Documents\\backend\\FogadoWebAPI\\FogadoWebAPI\\FogadoWebAPI\\Models\\Foglalas.cs",
+              "RelativeDocumentMoniker": "FogadoWebAPI\\Models\\Foglalas.cs",
+              "ToolTip": "C:\\Users\\kiss.bence\\Documents\\backend\\FogadoWebAPI\\FogadoWebAPI\\FogadoWebAPI\\Models\\Foglalas.cs",
+              "RelativeToolTip": "FogadoWebAPI\\Models\\Foglalas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T10:34:31.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Vendeg.cs",
+              "DocumentMoniker": "C:\\Users\\kiss.bence\\Documents\\backend\\FogadoWebAPI\\FogadoWebAPI\\FogadoWebAPI\\Models\\Vendeg.cs",
+              "RelativeDocumentMoniker": "FogadoWebAPI\\Models\\Vendeg.cs",
+              "ToolTip": "C:\\Users\\kiss.bence\\Documents\\backend\\FogadoWebAPI\\FogadoWebAPI\\FogadoWebAPI\\Models\\Vendeg.cs",
+              "RelativeToolTip": "FogadoWebAPI\\Models\\Vendeg.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T10:34:15.574Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
